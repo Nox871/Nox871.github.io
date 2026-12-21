@@ -34,7 +34,7 @@ export const en: Messages = {
       { label: "Exchange 2026", figure: "Colombia", title: "A scholarship took me to Bucaramanga for a semester. There I built Convenia, an app that compares supermarket prices." },
       { label: "Video games", figure: "Threadbare", title: "I told the story of my dog in a video game, and it is now in the official repository." },
       { label: "Pixel art", figure: "21 pages", title: "of guide to drawing in the Threadbare style, the one I wish I had had when starting." },
-      { label: "Experience", figure: "Since 2020", title: "I was already working with data, before starting university. Santillana and CRC Perú Cruceros came later, where reports came to take 40% less time." },
+      { label: "Experience", figure: "Since 2020", title: "I was already working with data, before starting university. Santillana came later, then CRC Perú Cruceros, where reports came to take 40% less time, and Solera as a Full-Stack Developer." },
     ],
   },
   greeting: {

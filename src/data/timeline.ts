@@ -76,6 +76,18 @@ export const timeline: TimelineEntry[] = [
     },
   },
   {
+    id: 'solera',
+    kind: 'work',
+    year: '2024',
+    period: { es: 'Julio 2024 – junio 2026', en: 'July 2024 – June 2026' },
+    title: { es: 'Desarrollador Full-Stack', en: 'Full-Stack Developer' },
+    place: 'Solera · Lima, híbrido',
+    detail: {
+      es: 'Interfaces con Angular y Vue.js, APIs REST en Python con Django, Flask y FastAPI, y bases de datos PostgreSQL.',
+      en: 'Interfaces with Angular and Vue.js, REST APIs in Python with Django, Flask and FastAPI, and PostgreSQL databases.',
+    },
+  },
+  {
     id: 'crc',
     kind: 'work',
     year: '2024',

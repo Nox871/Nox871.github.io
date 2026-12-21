@@ -107,6 +107,11 @@ const level = () => (tilt.value = { x: 0, y: 0 })
                 <button v-else-if="cover(project)" type="button" class="frame__shot" :aria-label="`${t('story.zoom')}: ${project.name}`" @click="zoomed = 0">
                   <img :src="`${base}${cover(project)}`" :alt="pick(project.images![0]!.alt)" width="1440" height="900" />
                 </button>
+                <div v-else class="frame__text">
+                  <h3>{{ project.name }}</h3>
+                  <p>{{ pick(project.description) }}</p>
+                  <ul><li v-for="line in project.highlights" :key="line.en">{{ pick(line) }}</li></ul>
+                </div>
               </div>
             </Transition>
           </div>
@@ -469,5 +474,13 @@ const level = () => (tilt.value = { x: 0, y: 0 })
   .swap-leave-to {
     transform: none;
   }
+}
+
+.frame__text {
+  display: grid;
+  gap: 0.75rem;
+  align-content: center;
+  aspect-ratio: 1440 / 900;
+  padding: 2rem;
 }
 </style>

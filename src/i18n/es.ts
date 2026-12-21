@@ -32,7 +32,7 @@ export const es = {
       { label: "Intercambio 2026", figure: "Colombia", title: "Una beca me llevó un semestre a Bucaramanga. Allí creé Convenia, una app que compara precios de supermercado." },
       { label: "Videojuegos", figure: "Threadbare", title: "Conté la historia de mi perro en un videojuego, y hoy está en el repositorio oficial." },
       { label: "Pixel art", figure: "21 páginas", title: "de guía para dibujar al estilo de Threadbare, la que me habría gustado tener al empezar." },
-      { label: "Experiencia", figure: "Desde 2020", title: "ya trabajaba con datos, antes de entrar a la universidad. Después vinieron Santillana y CRC Perú Cruceros, donde los reportes pasaron a tomar un 40 % menos de tiempo." },
+      { label: "Experiencia", figure: "Desde 2020", title: "ya trabajaba con datos, antes de entrar a la universidad. Después vinieron Santillana, CRC Perú Cruceros, donde los reportes pasaron a tomar un 40 % menos de tiempo, y Solera como desarrollador Full-Stack." },
     ],
   },
   greeting: {

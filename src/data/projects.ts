@@ -221,6 +221,31 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: 'vidasana',
+    name: 'VidaSana',
+    tagline: {
+      es: 'Citas médicas con Spring Boot y Angular',
+      en: 'Medical appointments with Spring Boot and Angular',
+    },
+    description: {
+      es: 'Un proyecto académico para reservar y gestionar citas médicas, con una API REST en Java y un frontend aparte en Angular.',
+      en: 'A university project to book and manage medical appointments, with a REST API in Java and a separate Angular frontend.',
+    },
+    highlights: [
+      {
+        es: 'Cada rol tiene su panel: paciente, médico y administrador.',
+        en: 'Each role has its own dashboard: patient, doctor and administrator.',
+      },
+      {
+        es: 'Sesión con JWT, recuperación de contraseña por correo y pruebas de los controladores.',
+        en: 'JWT sessions, password recovery by email and controller tests.',
+      },
+    ],
+    stack: ['Java', 'Spring Boot', 'Angular', 'Angular Material', 'MySQL', 'JWT'],
+    main: ['Java', 'Spring Boot', 'Angular'],
+    links: [],
+  },
+  {
     id: 'medisol',
     name: 'MediSol',
     tagline: {
